@@ -1,0 +1,45 @@
+{
+  "name": "executive-ai",
+  "version": "1.0.0",
+  "description": "Osobní ředitel - Executive AI Agent pro projektový management a rozhodování",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "lint": "eslint src --ext .ts",
+    "db:push": "supabase db push"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "project-management",
+    "telegram",
+    "supabase"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.0",
+    "@supabase/supabase-js": "^2.46.0",
+    "date-fns": "^4.1.0",
+    "dotenv": "^16.4.0",
+    "googleapis": "^144.0.0",
+    "imap-simple": "^5.1.0",
+    "mailparser": "^3.9.9",
+    "node-telegram-bot-api": "^0.66.0",
+    "openai": "^6.42.0",
+    "ws": "^8.21.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/node-telegram-bot-api": "^0.64.0",
+    "@types/ws": "^8.18.1",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^9.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

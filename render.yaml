@@ -1,0 +1,18 @@
+services:
+  - type: worker
+    name: executive-ai-bot
+    runtime: docker
+    plan: free
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: AI_PROVIDER
+        value: openai
+      - key: OPENAI_MODEL
+        value: gpt-4o
+      - key: ANTHROPIC_MODEL
+        value: claude-3-5-sonnet-20241022
+      - key: TIMEZONE
+        value: Europe/Prague
+      - key: DAILY_BRIEFING_HOUR
+        value: "7"
